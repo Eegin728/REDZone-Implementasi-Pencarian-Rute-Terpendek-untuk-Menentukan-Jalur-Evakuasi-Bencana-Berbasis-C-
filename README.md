@@ -25,8 +25,8 @@ Pastikan Perangkat sudah terpasang compiler bahasa pemograman c++ yaitu g++
 
  ** Clone repository & Install: **
    ```bash
-   git clone https://github.com/Eegin728/REDZone - Implementasi Pencarian Rute Terpendek Untuk Menentukan Jalur Evakuasi Bencana Berbasis C++
-   cd REDZone - Implementasi Pencarian Rute Terpendek Untuk Menentukan Jalur Evakuasi Bencana Berbasis C++
+   https://github.com/Eegin728/REDZone-Implementasi-Pencarian-Rute-Terpendek-untuk-Menentukan-Jalur-Evakuasi-Bencana-Berbasis-C-.git
+   cd REDZone-Implementasi-Pencarian-Rute-Terpendek-untuk-Menentukan-Jalur-Evakuasi-Bencana-Berbasis-C-
    g++ main.cpp evakuasi.cpp data.cpp -o main
    ./main
    ```
